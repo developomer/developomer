@@ -9,7 +9,7 @@ I build tools for everyday tasks, from calculating the total on a receipt to kee
 | Project | What to explore |
 | --- | --- |
 | Atölye 47 | A responsive architecture portfolio with project filters and a detail view, built with vanilla JavaScript. |
-| Fatura CLI | A Turkish command-line calculator with per-item VAT, decimal arithmetic and executable tests. |
+| [Fatura CLI](https://github.com/developomer/fatura-cli) | A Turkish command-line calculator with per-item VAT, decimal arithmetic and executable tests. |
 | [Apart System](https://github.com/itidala/apart.system) | An Android app for residents to review expenses and vote on proposals, built with Compose, Room and Firestore. |
 
 ## On my workbench
