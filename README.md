@@ -1,6 +1,6 @@
 # Ömer Tokay
 
-**Java Backend & Full-Stack Web Developer** · Ankara, Türkiye · [Türkçe](README.tr.md)
+**Java Backend & Full-Stack Web Developer** · Ankara, Türkiye · [Türkçe](https://github.com/developomer/developomer/blob/main/README.tr.md)
 
 [Explore my 3D portfolio](https://portfolio-3d-itidala.firebaseapp.com/)  ·  [Selected projects](https://portfolio-3d-itidala.firebaseapp.com/#projects)  ·  [LinkedIn](https://www.linkedin.com/in/omertokay)
 
@@ -10,7 +10,7 @@ Click the desk to enter my portfolio. Drag to rotate the scene, select an object
 
 ![Java, Spring Boot, PostgreSQL, Flutter, Kotlin, React, Three.js](assets/skills.svg)
 
-## What I build
+## Selected work
 
 I build Java services for business applications and the interfaces people use to work with them. My projects range from a room calendar for a guest house to an interactive 3D workspace.
 
