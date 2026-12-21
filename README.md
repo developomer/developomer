@@ -1,19 +1,32 @@
 # Ömer Tokay
 
-**Software developer · Java, Kotlin and TypeScript**
+**Java Backend & Full-Stack Web Developer** · Ankara, Türkiye · [Türkçe](README.tr.md)
 
-I build tools for everyday tasks, from calculating the total on a receipt to keeping track of shared expenses in an apartment building. I also experiment with how people explore spaces on screen, using photography, motion and 3D scenes.
+[Explore my 3D portfolio](https://portfolio-3d-itidala.firebaseapp.com/)  ·  [Selected projects](https://portfolio-3d-itidala.firebaseapp.com/#projects)  ·  [LinkedIn](https://www.linkedin.com/in/omertokay)
 
-## Selected work
+[![Interactive portfolio with a 3D desk, monitor and fan](assets/hero.png)](https://portfolio-3d-itidala.firebaseapp.com/)
 
-| Project | What to explore |
+Click the desk to enter my portfolio. Drag to rotate the scene, select an object to open a section or switch the lights to see the same space at night.
+
+![Java, Spring Boot, PostgreSQL, Flutter, Kotlin, React, Three.js](assets/skills.svg)
+
+## What I build
+
+I build Java services for business applications and the interfaces people use to work with them. My projects range from a room calendar for a guest house to an interactive 3D workspace.
+
+| Project | Engineering focus |
 | --- | --- |
-| Atölye 47 | A responsive architecture portfolio with project filters and a detail view, built with vanilla JavaScript. |
-| [Fatura CLI](https://github.com/developomer/fatura-cli) | A Turkish command-line calculator with per-item VAT, decimal arithmetic and executable tests. |
-| [Apart System](https://github.com/itidala/apart.system) | An Android app for residents to review expenses and vote on proposals, built with Compose, Room and Firestore. |
+| [3D Portfolio](https://portfolio-3d-itidala.firebaseapp.com/) | React Three Fiber renders the desk. GSAP moves the camera between objects, and the scene adapts to reduced-motion preferences. |
+| [Misafir Derneği](https://misafirdernegi.com/) | Flutter and Riverpod for room availability, booking timelines and check-in workflows. Tests cover date ranges and room selection. |
+| [Apart System](https://github.com/itidala/apart.system) | Kotlin and Jetpack Compose for resident voting and shared expenses, with Room storage and Firestore synchronization. |
+| Accounting application | Java and Spring Boot for sales, purchase invoices and payments. PostgreSQL stores the records, with unit and integration tests for the service layer. |
+| [Fatura CLI](https://github.com/developomer/fatura-cli) | A small public Java example showing why rounding each line with BigDecimal keeps an invoice total consistent. |
 
-## On my workbench
+<details>
+<summary>Inside the portfolio · night mode and project browser</summary>
 
-I’m exploring how a mobile field journal can connect a camera, a map and a list of observations. On the web, I’m working with React Three Fiber to combine 3D models with readable, accessible interfaces.
+[![Desk in night mode](assets/night.png)](https://portfolio-3d-itidala.firebaseapp.com/)
 
-[Browse my repositories](https://github.com/developomer?tab=repositories)
+[![Project browser](assets/projects.png)](https://portfolio-3d-itidala.firebaseapp.com/#projects)
+
+</details>
